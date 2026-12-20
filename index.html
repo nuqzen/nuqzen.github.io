@@ -3,41 +3,352 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>NUQZEN</title>
-<style>
-  :root { --gold: #d4a64a; --gold-text: #876616; --ink: #141414; --muted: #6e695e; --bg: #faf6ec; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-  main { max-width: 640px; margin: 0 auto; padding: 56px 20px 48px; }
-  header { display: flex; align-items: center; gap: 14px; padding-bottom: 18px; border-bottom: 2px solid var(--gold); }
-  .logo { width: 52px; height: 52px; flex: none; }
-  .brand { font-size: 26px; font-weight: 600; letter-spacing: 0.28em; margin: 0; }
-  .line { font-size: 18px; margin: 28px 0; }
-  ul { padding-left: 20px; }
-  a { color: var(--gold-text); font-weight: 600; }
-  footer { margin-top: 28px; color: var(--muted); font-size: 14px; }
-</style>
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAF6EC" media="(prefers-color-scheme: light)">
+<title>NUQZEN – Private apps that keep your data on your phone</title>
+<meta name="description" content="NUQZEN Vault keeps your photos, documents, ID cards and passwords encrypted on your Android phone. No account. No ads. No trackers. This version of the app has no internet permission.">
+<link rel="canonical" href="https://nuqzen.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main>
-  <header>
-    <svg class="logo" viewBox="31 22 138 156" role="img" aria-label="NUQZEN logo">
-      <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="#a8801f" stroke-width="16" stroke-linejoin="round"/>
-      <circle cx="100" cy="88" r="14" fill="#a8801f"/>
-      <polygon points="92,96 108,96 113,128 87,128" fill="#a8801f"/>
-    </svg>
-    <p class="brand">NUQZEN</p>
-  </header>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <p class="line">Private apps that keep your data on your phone.</p>
+<header class="site-header">
+  <div class="nq-sec header-inner">
+    <a class="brand" href="#top" aria-label="NUQZEN home">
+      <svg class="mark" width="38" height="38" viewBox="0 0 200 200" aria-hidden="true">
+        <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+        <circle cx="100" cy="100" r="17" fill="currentColor"></circle>
+      </svg>
+      <span class="wordmark">NUQZEN</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#vault">Vault</a>
+      <a href="#how">How it works</a>
+      <a href="#see">What we can see</a>
+      <a href="#plans">Plans</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
 
-  <ul>
-    <li><a href="vault/privacy/">NUQZEN Vault – Privacy policy</a></li>
-  </ul>
+<main id="main">
+  <section id="top" class="nq-sec hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <span class="kicker">
+        <svg class="kicker-mark" width="22" height="22" viewBox="0 0 200 200" aria-hidden="true">
+          <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+          <circle cx="100" cy="88" r="14" fill="currentColor"></circle>
+          <polygon points="92,96 108,96 113,128 87,128" fill="currentColor"></polygon>
+        </svg>
+        NUQZEN Vault · for Android
+      </span>
+      <h1 id="hero-title">Your files and passwords.<br>Encrypted on your phone.<br><span class="h1-gold">Only yours.</span></h1>
+      <p class="hero-text">NUQZEN Vault keeps your photos, documents, ID cards and passwords encrypted on your Android phone. No account. No cloud of ours. This version of the app has no internet permission.</p>
+      <div class="hero-actions">
+        <span class="btn-soon">Coming soon to Google Play</span>
+        <a class="btn-link" href="vault/privacy/">Read the privacy policy</a>
+      </div>
+    </div>
 
-  <footer>Contact: <a href="mailto:nuqzen.app@gmail.com">nuqzen.app@gmail.com</a></footer>
+    <div class="hero-visual">
+      <div class="phone" role="img" aria-label="Example NUQZEN Vault home screen with sample data">
+        <div class="phone-screen">
+          <div class="phone-head">
+            <svg class="kicker-mark" width="20" height="20" viewBox="0 0 200 200" aria-hidden="true">
+              <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+              <circle cx="100" cy="88" r="14" fill="currentColor"></circle>
+              <polygon points="92,96 108,96 113,128 87,128" fill="currentColor"></polygon>
+            </svg>
+            <span class="phone-wordmark">NUQZEN</span>
+          </div>
+          <div class="phone-card">
+            <div class="phone-card-title">Your vault is protected</div>
+            <div class="phone-card-sub">Encrypted on this phone · No internet</div>
+            <div class="phone-row"><span class="phone-check" aria-hidden="true">✓</span><span class="phone-row-a">Passwords backed up</span><span class="phone-row-b">2 min ago</span></div>
+            <div class="phone-row"><span class="phone-check" aria-hidden="true">✓</span><span class="phone-row-a">Files copied to your folder</span><span class="phone-row-b">All copied</span></div>
+            <div class="phone-row"><span class="phone-check" aria-hidden="true">✓</span><span class="phone-row-a">Last backup file</span><span class="phone-row-b">Today</span></div>
+            <div class="phone-row"><span class="phone-check" aria-hidden="true">✓</span><span class="phone-row-a">Recovery words</span><span class="phone-row-b">Checked</span></div>
+          </div>
+          <div class="phone-cats">
+            <div class="phone-cat"><div class="phone-cat-t">ID Cards</div><div class="phone-cat-c">14 files</div></div>
+            <div class="phone-cat"><div class="phone-cat-t">Documents</div><div class="phone-cat-c">57 files</div></div>
+            <div class="phone-cat"><div class="phone-cat-t">Photos</div><div class="phone-cat-c">412 files</div></div>
+            <div class="phone-cat"><div class="phone-cat-t">Videos</div><div class="phone-cat-c">38 files</div></div>
+            <div class="phone-cat"><div class="phone-cat-t">Medical</div><div class="phone-cat-c">19 files</div></div>
+            <div class="phone-cat"><div class="phone-cat-t">Property</div><div class="phone-cat-c">52 files</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promises" aria-labelledby="promises-title">
+    <div class="nq-sec">
+      <h2 id="promises-title" class="sr-only">Our promises</h2>
+      <ul class="promise-grid">
+        <li>
+          <span class="icon-tile" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5-2.8M19 13a10 10 0 0 0-2.3-1.6M12 20h.01"></path></svg>
+          </span>
+          <div>
+            <h3>No internet permission</h3>
+            <p>The app cannot send anything anywhere.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon-tile" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-4 4-6 8-6s7 2 8 6M3 3l18 18"></path></svg>
+          </span>
+          <div>
+            <h3>No account</h3>
+            <p>No email, no sign-up, nothing to leak.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon-tile" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+          </span>
+          <div>
+            <h3>Encrypted on the phone</h3>
+            <p>AES-256, unlocked only by your PIN, fingerprint or recovery words.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon-tile" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5"></path></svg>
+          </span>
+          <div>
+            <h3>No ads, no trackers</h3>
+            <p>No analytics. We collect no data.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="vault" class="nq-sec section" aria-labelledby="vault-title">
+    <div class="section-head">
+      <span class="kicker">What it keeps safe</span>
+      <h2 id="vault-title" class="section-title">One vault for the things you can't lose.</h2>
+    </div>
+    <div class="feature-grid">
+      <article class="card">
+        <span class="icon-tile icon-tile-lg" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v10H3z"></path></svg>
+        </span>
+        <h3>Files &amp; photos</h3>
+        <p>Photos, videos, PDFs, ID cards, medical and property papers - sorted into categories and your own folders, with built-in viewers. Nothing is opened outside the vault unless you choose.</p>
+      </article>
+      <article class="card">
+        <span class="icon-tile icon-tile-lg" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 15a4 4 0 1 1 3.5-6H21v3h-2v2h-3v-2h-4.5A4 4 0 0 1 8 15z"></path></svg>
+        </span>
+        <h3>Passwords</h3>
+        <p>Logins, bank details, cards, PINs, Wi-Fi and recovery codes - with a health check for weak and reused passwords, folders and your own fields.</p>
+      </article>
+      <article class="card">
+        <span class="icon-tile icon-tile-lg" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9zM12 15V10M9.5 12.5L12 10l2.5 2.5"></path></svg>
+        </span>
+        <h3>Backups you own</h3>
+        <p>Back up to a folder you choose - Google Drive or a folder on your phone. Everything is encrypted before it leaves the app and opens only with your recovery words.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="how" class="nq-sec section" aria-labelledby="how-title">
+    <div class="section-head">
+      <span class="kicker">How it works</span>
+      <h2 id="how-title" class="section-title">Three steps. Then it just works.</h2>
+    </div>
+    <ol class="step-grid">
+      <li class="step">
+        <span class="step-n" aria-hidden="true">01</span>
+        <h3>Write down your recovery words</h3>
+        <p>12 or 24 words – with your backup, the way back in if you lose your phone or forget your PIN. Print the Recovery Kit and keep it safe.</p>
+      </li>
+      <li class="step">
+        <span class="step-n" aria-hidden="true">02</span>
+        <h3>Set a PIN</h3>
+        <p>A 6-digit PIN opens your vault. Fingerprint unlock is optional.</p>
+      </li>
+      <li class="step">
+        <span class="step-n" aria-hidden="true">03</span>
+        <h3>Choose a backup folder</h3>
+        <p>Pick Google Drive or a folder on your phone. Your passwords are saved there automatically – with Pro, your files too. Everything is encrypted first.</p>
+      </li>
+    </ol>
+    <p class="callout">We can't see your data – and we can't recover it either. Your recovery words and your backup can. Keep the words on paper, somewhere safe.</p>
+  </section>
+
+  <section id="see" class="nq-sec section" aria-labelledby="see-title">
+    <div class="section-head">
+      <span class="kicker">Honest by design</span>
+      <h2 id="see-title" class="section-title">What anyone can - and can't - see.</h2>
+    </div>
+    <div class="see-wrap">
+      <table class="see-table" role="table">
+        <caption class="sr-only">What NUQZEN, your backup folder app and Google Play can and cannot see</caption>
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">Who</th>
+            <th scope="col" role="columnheader" class="can-see">Can see</th>
+            <th scope="col" role="columnheader" class="can-never">Can never see</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row">
+            <th scope="row" role="rowheader">NUQZEN (us)</th>
+            <td role="cell" data-label="Can see">Nothing – unless you choose to email us a crash report or feedback.</td>
+            <td role="cell" data-label="Can never see">Your files, passwords, file names, PIN or recovery words.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Your backup folder app (e.g. Google Drive)</th>
+            <td role="cell" data-label="Can see">How many encrypted copies there are, their sizes, when they were saved and which phones saved them.</td>
+            <td role="cell" data-label="Can never see">What is inside them or the original file names.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">Google Play</th>
+            <td role="cell" data-label="Can see">What Google Play records when you install, update or buy apps – under Google's own privacy policy.</td>
+            <td role="cell" data-label="Can never see">Anything inside your vault.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="plans" class="nq-sec section" aria-labelledby="plans-title">
+    <div class="section-head">
+      <span class="kicker">Plans</span>
+      <h2 id="plans-title" class="section-title">Pay once, if you want more. No subscriptions.</h2>
+      <p class="section-sub">Your data is never locked. A plan only changes what you can add - never what you can open, export or restore.</p>
+    </div>
+    <div class="plan-grid">
+      <article class="plan plan-free">
+        <div class="plan-head">
+          <h3>Free</h3>
+          <span class="plan-price">₹0</span>
+        </div>
+        <div class="plan-note">Everything you need to start.</div>
+        <ul class="plan-list">
+          <li>20 passwords</li>
+          <li>100 files</li>
+          <li>Passwords auto-backup</li>
+          <li>Manual backup files</li>
+          <li>Restore from your backup file or folder</li>
+        </ul>
+      </article>
+      <article class="plan plan-pro">
+        <div class="plan-head">
+          <h3>Pro</h3>
+          <span class="plan-price">₹199</span>
+        </div>
+        <div class="plan-note">One-time purchase.</div>
+        <ul class="plan-list">
+          <li>Unlimited passwords</li>
+          <li>2,000 files</li>
+          <li>Files auto-backup to your folder</li>
+          <li>Everything in Free</li>
+        </ul>
+      </article>
+      <article class="plan plan-premium">
+        <div class="plan-head">
+          <h3>Premium</h3>
+          <span class="plan-price">₹499</span>
+        </div>
+        <div class="plan-note">One-time purchase.</div>
+        <ul class="plan-list">
+          <li>Unlimited passwords and files</li>
+          <li>Everything in Pro</li>
+          <li>Extra protection features as they are built</li>
+        </ul>
+      </article>
+    </div>
+    <p class="plans-note">Upgrades will be one-time Google Play purchases. They are not on sale yet. Premium extras are listed only once they are built.</p>
+  </section>
+
+  <section id="faq" class="nq-sec section" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faq-title" class="section-title">Good questions.</h2>
+    </div>
+    <div class="faq-grid">
+      <article class="faq-card">
+        <h3>What if I lose my phone?</h3>
+        <p>Install NUQZEN Vault on the new phone, tap Restore, choose your backup file or folder and type your recovery words.</p>
+      </article>
+      <article class="faq-card">
+        <h3>What if I forget my PIN?</h3>
+        <p>If you set up recovery words, tap “Forgot PIN? Use your recovery words” on the lock screen and set a new PIN.</p>
+      </article>
+      <article class="faq-card">
+        <h3>Can NUQZEN reset my recovery words?</h3>
+        <p>No. Nobody can - that is what keeps your vault private. Without the words and a backup, a lost vault cannot be opened.</p>
+      </article>
+      <article class="faq-card">
+        <h3>Why no internet permission?</h3>
+        <p>So the app physically cannot send your data anywhere. Backups go through the folder app you choose.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="apps" class="nq-sec section" aria-labelledby="apps-title">
+    <div class="section-head">
+      <span class="kicker">NUQZEN apps</span>
+      <h2 id="apps-title" class="section-title">One promise in every app.</h2>
+      <p class="section-sub">Every NUQZEN app is built to keep your data on your phone, open with the same recovery words, and never show you ads.</p>
+    </div>
+    <div class="apps-grid">
+      <article class="app-card app-vault">
+        <svg class="vault-mark-lg" width="64" height="64" viewBox="0 0 200 200" aria-hidden="true">
+          <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+          <circle cx="100" cy="88" r="14" fill="currentColor"></circle>
+          <polygon points="92,96 108,96 113,128 87,128" fill="currentColor"></polygon>
+        </svg>
+        <div class="app-body">
+          <h3>NUQZEN Vault</h3>
+          <p>Files, photos and passwords - encrypted on your phone.</p>
+          <span class="status">Coming soon to Google Play</span>
+        </div>
+      </article>
+      <article class="app-card app-more">
+        <svg class="master-mark-lg" width="64" height="64" viewBox="0 0 200 200" aria-hidden="true">
+          <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+          <circle cx="100" cy="100" r="17" fill="currentColor"></circle>
+        </svg>
+        <div class="app-body">
+          <h3>More private apps</h3>
+          <p>Built the same way. We'll list them here when they are ready.</p>
+        </div>
+      </article>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="nq-sec footer-inner">
+    <div class="footer-brand">
+      <span class="footer-lockup">
+        <svg class="footer-mark" width="26" height="26" viewBox="0 0 200 200" aria-hidden="true">
+          <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+          <circle cx="100" cy="100" r="17" fill="currentColor"></circle>
+        </svg>
+        <span class="footer-wordmark">NUQZEN</span>
+      </span>
+      <span>Private apps that keep your data on your phone.</span>
+    </div>
+    <div class="footer-links">
+      <a href="vault/privacy/">Privacy policy</a>
+      <a href="mailto:nuqzen.app@gmail.com">nuqzen.app@gmail.com</a>
+      <span>© 2026 NUQZEN · Made in India</span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
