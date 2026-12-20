@@ -5,39 +5,78 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAF6EC" media="(prefers-color-scheme: light)">
 <title>NUQZEN Vault – Privacy Policy</title>
 <style>
-  :root { --gold: #d4a64a; --gold-mark: #a8801f; --gold-text: #876616; --ink: #141414; --muted: #6e695e; --bg: #faf6ec; --card: #ffffff; --line: #e8e1d0; }
+  :root {
+    color-scheme: dark;
+    --bg: #0B0B0C;
+    --surface: #141210;
+    --border: #2A2620;
+    --ink: #F5F0E6;
+    --muted: #B8B0A0;
+    --gold: #D4A64A;
+    --gold-text: #D4A64A;
+    --focus: #F0D58C;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      --bg: #FAF6EC;
+      --surface: #FFFFFF;
+      --border: #E7DFCC;
+      --ink: #141414;
+      --muted: #6E695E;
+      --gold: #A8801F;
+      --gold-text: #876616;
+      --focus: #876616;
+    }
+  }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; }
-  header { display: flex; align-items: center; gap: 14px; padding-bottom: 18px; border-bottom: 2px solid var(--gold); }
-  .logo { width: 52px; height: 52px; flex: none; }
-  .brand { font-size: 22px; font-weight: 600; letter-spacing: 0.28em; margin: 0; }
-  .product { margin: 0; font-size: 12px; letter-spacing: 0.12em; }
-  .tagline { margin: 0; color: var(--muted); font-size: 14px; }
-  h1 { font-size: 28px; line-height: 1.25; margin: 28px 0 4px; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 24px 48px; }
+  header { display: flex; align-items: center; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+  .brand-link { display: inline-flex; align-items: center; gap: 14px; color: inherit; font-weight: 400; text-decoration: none; }
+  .brand-link:hover { text-decoration: none; }
+  .brand-link:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; border-radius: 6px; }
+  .logo { width: 52px; height: 52px; flex: none; color: var(--gold); }
+  .brand-text { display: flex; flex-direction: column; }
+  .brand { display: block; font-size: 22px; font-weight: 600; letter-spacing: 0.28em; line-height: 1; margin: 0; color: var(--gold-text); }
+  .product { display: block; font-size: 12px; letter-spacing: 0.12em; line-height: 1.35; margin: 4px 0 0; color: var(--ink); }
+  .tagline { display: block; font-size: 14px; line-height: 1.4; margin: 2px 0 0; color: var(--muted); }
+  h1 { font-size: clamp(26px, 5vw, 32px); font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; margin: 28px 0 4px; }
   .updated { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 6px 22px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 6px 22px; }
   .card p { margin: 16px 0; }
   .contact { margin-top: 22px; }
-  a { color: var(--gold-text); font-weight: 600; }
-  footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+  a { color: var(--gold-text); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+  footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  @media (max-width: 420px) {
+    main { padding: 24px 16px 40px; }
+    .logo { width: 44px; height: 44px; }
+    .brand { font-size: 20px; }
+    .card { padding: 4px 18px; }
+  }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <svg class="logo" viewBox="31 22 138 156" role="img" aria-label="NUQZEN Vault logo">
-      <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="#a8801f" stroke-width="16" stroke-linejoin="round"/>
-      <circle cx="100" cy="88" r="14" fill="#a8801f"/>
-      <polygon points="92,96 108,96 113,128 87,128" fill="#a8801f"/>
-    </svg>
-    <div>
-      <p class="brand">NUQZEN</p>
-      <p class="product">VAULT</p>
-      <p class="tagline">Your files, only yours.</p>
-    </div>
+    <a class="brand-link" href="/">
+      <svg class="logo" viewBox="0 0 200 200" aria-hidden="true">
+        <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/>
+        <circle cx="100" cy="100" r="17" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand">NUQZEN</span>
+        <span class="product">VAULT</span>
+        <span class="tagline">Your files, only yours.</span>
+      </span>
+    </a>
   </header>
 
   <h1>NUQZEN Vault privacy policy</h1>
