@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAF6EC" media="(prefers-color-scheme: light)">
+<title>NUQZEN Vault help – NUQZEN</title>
+<meta name="description" content="Help for NUQZEN Vault: new phone restore, Forgot PIN, backup folder, Recovery Kit, Free, Pro and Premium limits, and auto-backup messages.">
+<link rel="canonical" href="https://nuqzen.github.io/vault/help/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="nq-sec header-inner">
+    <a class="brand" href="/" aria-label="NUQZEN home">
+      <svg class="mark" width="38" height="38" viewBox="0 0 200 200" aria-hidden="true">
+        <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+        <circle cx="100" cy="100" r="17" fill="currentColor"></circle>
+      </svg>
+      <span class="wordmark">NUQZEN</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#apps">Apps</a>
+      <a href="/#vault">Vault</a>
+      <a href="/#how">How it works</a>
+      <a href="/#see">What we can see</a>
+      <a href="/#plans">Plans</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/vault/help/" aria-current="page">Help</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="nq-sec page-head" aria-labelledby="help-title">
+    <span class="kicker">
+      <svg class="kicker-mark" width="22" height="22" viewBox="0 0 200 200" aria-hidden="true">
+        <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+        <circle cx="100" cy="88" r="14" fill="currentColor"></circle>
+        <polygon points="92,96 108,96 113,128 87,128" fill="currentColor"></polygon>
+      </svg>
+      NUQZEN Vault · Help
+    </span>
+    <h1 id="help-title" class="page-title">NUQZEN Vault help</h1>
+    <nav class="jump-links" aria-label="Help sections">
+      <a href="#new-phone">New phone restore</a>
+      <a href="#forgot-pin">Forgot PIN</a>
+      <a href="#backup-folder">Backup folder</a>
+      <a href="#recovery-kit">Recovery Kit</a>
+      <a href="#plans">Free, Pro and Premium</a>
+      <a href="#auto-backup-problems">Auto-backup problems</a>
+    </nav>
+  </section>
+
+  <section id="new-phone" class="nq-sec section help-section" aria-labelledby="new-phone-title">
+    <h2 id="new-phone-title" class="section-title">New phone restore</h2>
+    <div class="help-stack">
+      <div class="card help-card">
+        <p>Uninstalling the app or clearing its data/storage deletes the vault from the phone.</p>
+        <p>Make a backup file and keep your recovery words first.</p>
+        <p>A backup file (.nuqzen) opens only with your recovery words.</p>
+      </div>
+      <div class="card help-card">
+        <h3>If you have a .nuqzen backup file</h3>
+        <ol class="help-steps">
+          <li>If you have a .nuqzen backup file, restore it first: Restore → Choose backup file → the file → your recovery words.</li>
+          <li>When NUQZEN asks "Back up your passwords automatically?", tap Choose folder and choose the same folder (for example NUQZEN Backups).</li>
+        </ol>
+        <p>Passwords newer than the backup file come in without your words, then auto-backup starts.</p>
+        <p>If you tap "Later", do it later from Backup tab → Passwords auto-backup or the dashboard reminder.</p>
+      </div>
+      <div class="card help-card">
+        <h3>If you restore from the backup folder</h3>
+        <p>Welcome → Restore → Choose backup folder → the same folder → recovery words → new PIN.</p>
+        <p>The vault opens at once; files arrive with "Getting N of M files…" on the Backup page.</p>
+        <p>A file still on its way shows "Downloading…" when opened.</p>
+        <p>Lock in the middle and open again: the download goes on.</p>
+        <p>Pro is not needed.</p>
+        <p>When the network drops it says "Waiting for Google Drive…" and NUQZEN tries again by itself; no file should end up "Couldn't restore".</p>
+      </div>
+      <p class="callout">If you lose your phone and your recovery words, nobody, including NUQZEN, can open your files.</p>
+    </div>
+  </section>
+
+  <section id="forgot-pin" class="nq-sec section help-section" aria-labelledby="forgot-pin-title">
+    <h2 id="forgot-pin-title" class="section-title">Forgot PIN</h2>
+    <div class="help-stack">
+      <div class="card help-card">
+        <p>Tap "Forgot PIN? Use your recovery words" on the lock screen, type your recovery words, then set a new PIN.</p>
+        <p>These words are the master key to your vault: they restore a backup on a new phone and open the vault if you forget your PIN.</p>
+        <p>Write the words on paper. Screenshots are blocked; do not take a photo.</p>
+        <p>If you forget your PIN and also lose your recovery words, nobody, including NUQZEN, can open your files.</p>
+        <p>NUQZEN will never ask for your recovery words, PIN or passwords.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="backup-folder" class="nq-sec section help-section" aria-labelledby="backup-folder-title">
+    <h2 id="backup-folder-title" class="section-title">Choose or change your backup folder</h2>
+    <div class="help-stack">
+      <div class="card help-card">
+        <p>Backup tab → turn on "Passwords auto-backup" → choose a backup folder – Google Drive or a folder on this phone.</p>
+        <p>In Drive, make a new folder like "NUQZEN Backups"; My Drive itself can't be chosen.</p>
+        <p>A few seconds after each password change, NUQZEN saves an encrypted copy of your passwords there.</p>
+        <p>It keeps the newest 2, a few KB each.</p>
+        <p>It opens only with your recovery words.</p>
+        <p>On Free, keep making a manual backup file for your files; with Pro / Premium your files are copied into the same folder automatically.</p>
+        <p>The folder's app (for example Google Drive) can see how many backup copies there are, their sizes, when they were written and which phones wrote them.</p>
+        <p>It cannot see what is inside them or the original file names.</p>
+        <p>If that folder belongs to a cloud drive app (for example Google Drive), that app uploads it under your own account.</p>
+        <p>NUQZEN itself has no internet permission and sends nothing to us.</p>
+        <p>You can use "Save now", "Change folder" and "Turn off".</p>
+      </div>
+      <div class="card help-card">
+        <h3>Passwords made with old words</h3>
+        <p>If you set up a new vault (new words) and the folder has passwords of your old vault, NUQZEN shows "Old passwords found in this folder (made on …)".</p>
+        <p>Tap Enter words and enter your old recovery words; the passwords come into this vault.</p>
+        <p>It then asks "Remove the old copies…?".</p>
+        <p>Remove deletes only the old copies (Google Drive keeps them in its Trash for up to 30 days); after that you don't need your old words for passwords.</p>
+        <p>Also make a new .nuqzen backup file, because older backup files still open only with the old words.</p>
+        <p>Passwords → ⋮ → "Import passwords from another vault" does the same.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recovery-kit" class="nq-sec section help-section" aria-labelledby="recovery-kit-title">
+    <h2 id="recovery-kit-title" class="section-title">Recovery Kit</h2>
+    <div class="help-stack">
+      <div class="card help-card">
+        <p>At setup the app makes 12 recovery words (or 24 if you choose).</p>
+        <p>They are the master key to your vault.</p>
+        <p>Choose 12 words (recommended) or 24 words (extra security).</p>
+        <p>Write the words on paper. Screenshots are blocked; do not take a photo.</p>
+        <p>You can save or print a Recovery Kit PDF, optionally protected with a PDF password.</p>
+        <p>You can download it again later from Settings → Recovery Kit.</p>
+        <p>Settings → Recovery Kit: download the kit again, with and without a PDF password.</p>
+        <p>The app can remind you to check your words from time to time.</p>
+        <p>Never send your recovery words, PIN or passwords to anyone, not even to us.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans" class="nq-sec section help-section" aria-labelledby="plans-title">
+    <h2 id="plans-title" class="section-title">Free, Pro and Premium</h2>
+    <div class="plan-grid">
+      <article class="plan plan-free">
+        <div class="plan-head">
+          <h3>Free</h3>
+        </div>
+        <p>Free keeps 20 passwords and 100 files.</p>
+      </article>
+      <article class="plan plan-pro">
+        <div class="plan-head">
+          <h3>Pro</h3>
+        </div>
+        <p>Pro has unlimited passwords and 2,000 files.</p>
+      </article>
+      <article class="plan plan-premium">
+        <div class="plan-head">
+          <h3>Premium</h3>
+        </div>
+        <p>Premium has no limits.</p>
+      </article>
+    </div>
+    <div class="help-stack">
+      <div class="card help-card">
+        <p>NUQZEN Pro is ₹199 and Premium is ₹499 (one-time).</p>
+        <p>Payment goes through Google Play.</p>
+        <p>NUQZEN never sees your card or account.</p>
+        <p>Your data is never locked.</p>
+        <p>Restore, merge from another phone and "Bring in files" have no limit; over the limit everything still opens.</p>
+        <p>Everything you already have keeps working: open, view, edit, export, back up, and restore a backup.</p>
+        <p>One small note appears at 90 %, once.</p>
+        <p>At 95 files pick 10: the first 5 come in, then "5 more files need NUQZEN Pro" (on Pro at 2,000: "…need NUQZEN Premium").</p>
+        <p>CSV import: "You can add 15 of 50 on Free".</p>
+        <p>Settings → "NUQZEN plans": 3 cards; Premium features are marked "Coming".</p>
+        <p>Upgrades are not on sale yet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="auto-backup-problems" class="nq-sec section help-section" aria-labelledby="auto-backup-problems-title">
+    <h2 id="auto-backup-problems-title" class="section-title">If auto-backup shows a problem</h2>
+    <div class="help-stack">
+      <div class="card help-card">
+        <p>After you add or change a password and wait a few seconds, a new NUQZEN-passwords file should show in Drive (web), not 0 KB.</p>
+        <p>If the card shows "Copying N of M", you can lock the phone in the middle and open it later: copying continues.</p>
+        <p>You can try Pause / Resume and "Copy now".</p>
+        <p>With little free space on the phone the card says "Free up …".</p>
+        <p>If you delete one file in "NUQZEN data" in Drive (web), tap "Copy now" in NUQZEN: it is copied again.</p>
+        <p>"Check backup" on the Backup page reads and checks every copy.</p>
+        <p>An older version can't read the new passwords file ("made by a newer NUQZEN").</p>
+        <p>Update every phone that backs up passwords into the same Drive folder to this version.</p>
+      </div>
+      <div class="card help-card">
+        <p>If a folder doesn't work, the message shows a code (like F3); please put that code in your feedback.</p>
+        <p>In Private Space / Secure Folder, Passwords auto-backup needs Google Drive installed and signed in inside that space; a folder from the normal profile can't be used.</p>
+        <p>Freezes are not caught as crash reports; please describe them in a feedback email (what you were doing, phone model, Android version).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nq-sec help-section help-contact" aria-labelledby="contact-title">
+    <h2 id="contact-title" class="sr-only">Contact</h2>
+    <p class="callout">Questions or feedback: <a href="mailto:nuqzen.app@gmail.com">nuqzen.app@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="nq-sec footer-inner">
+    <div class="footer-brand">
+      <span class="footer-lockup">
+        <svg class="footer-mark" width="26" height="26" viewBox="0 0 200 200" aria-hidden="true">
+          <polygon points="100,30 160.6,65 160.6,135 100,170 39.4,135 39.4,65" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"></polygon>
+          <circle cx="100" cy="100" r="17" fill="currentColor"></circle>
+        </svg>
+        <span class="footer-wordmark">NUQZEN</span>
+      </span>
+      <span>Private apps that keep your data on your phone.</span>
+    </div>
+    <div class="footer-links">
+      <a href="/vault/privacy/">Privacy policy</a>
+      <a href="/vault/help/">Help</a>
+      <a href="mailto:nuqzen.app@gmail.com">nuqzen.app@gmail.com</a>
+      <span>© 2026 NUQZEN · Made in India</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
