@@ -1060,6 +1060,36 @@ a:focus-visible {
   padding-bottom: 64px;
 }
 
+.placeholder {
+  display: inline-block;
+  padding: 1px 6px;
+  border: 1px dashed var(--gold-text);
+  border-radius: 6px;
+  color: var(--gold-text);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.copy-box {
+  margin: 0;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  user-select: all;
+}
+
+.copy-box:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
 @media (max-width: 640px) {
   .hero {
     gap: 40px;
